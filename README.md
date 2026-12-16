@@ -99,3 +99,9 @@ Deployed on [Vercel](https://vercel.com/).
 ---
 
 Designed and developed with care. 🌹
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
