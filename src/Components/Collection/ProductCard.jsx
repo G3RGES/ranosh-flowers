@@ -35,7 +35,8 @@ function ProductCard({ product, highlighted }) {
         <a
           href={whatsappDetailsLink(
             t(product.nameKey, { lng: "ar" }),
-            product.type === "bouquet"
+            product.type === "bouquet",
+            product.image
           )}
           target="_blank"
           rel="noreferrer"

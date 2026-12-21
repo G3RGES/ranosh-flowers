@@ -35,7 +35,8 @@ function PackageCard({ packageItem, highlighted }) {
         <a
           href={whatsappDetailsLink(
             t(packageItem.nameKey, { lng: "ar" }),
-            false
+            false,
+            packageItem.image
           )}
           target="_blank"
           rel="noreferrer"

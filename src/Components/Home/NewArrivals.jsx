@@ -80,7 +80,8 @@ function NewArrivals() {
                 <a
                   href={whatsappDetailsLink(
                     t(bouquet.nameKey, { lng: "ar" }),
-                    true
+                    true,
+                    bouquet.image
                   )}
                   target="_blank"
                   rel="noreferrer"
