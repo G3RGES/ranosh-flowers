@@ -55,7 +55,7 @@ function Footer() {
               </Link>
 
               <Link
-                to="/#our-story"
+                to="/our-story"
                 className="transition-colors hover:text-white"
               >
                 {t("nav.about")}

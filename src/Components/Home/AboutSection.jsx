@@ -1,7 +1,9 @@
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
 
-function AboutSection() {
+function AboutSection({ variant = "full" }) {
+  const isTeaser = variant === "teaser";
   const { t, i18n } = useTranslation();
   const reduceMotion = useReducedMotion();
 
@@ -75,17 +77,23 @@ function AboutSection() {
             {t("about.description")}
           </p>
 
-          <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
-            {t("about.story1")}
-          </p>
+          {!isTeaser && (
+            <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
+              {t("about.story1")}
+            </p>
+          )}
 
-          <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
-            {t("about.story2")}
-          </p>
+          {!isTeaser && (
+            <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
+              {t("about.story2")}
+            </p>
+          )}
 
-          <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
-            {t("about.story3")}
-          </p>
+          {!isTeaser && (
+            <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
+              {t("about.story3")}
+            </p>
+          )}
 
           <div className="mt-7 flex items-center gap-4">
             <span className="text-2xl text-flower-gold" aria-hidden="true">
@@ -96,11 +104,21 @@ function AboutSection() {
             </p>
           </div>
 
+          {isTeaser && (
+            <Link
+              to="/our-story"
+              className="mt-8 inline-flex items-center border-b border-flower-gold pb-2 text-sm font-semibold text-flower-burgundy transition-colors hover:border-flower-burgundy"
+            >
+              {t("about.readStory")} →
+            </Link>
+          )}
+
           <div className="mt-9 h-px w-24 bg-flower-gold/70" />
         </motion.div>
       </div>
 
       {/* Customer moments */}
+      {!isTeaser && (
       <motion.div
         {...reveal}
         className="mx-auto mt-20 max-w-7xl px-5 sm:mt-24 sm:px-8"
@@ -134,6 +152,7 @@ function AboutSection() {
           ))}
         </div>
       </motion.div>
+      )}
     </section>
   );
 }

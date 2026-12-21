@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "react-router";
 import { useTranslation } from "react-i18next";
 import products from "../data/products";
 import packages from "../data/packages";
@@ -15,6 +16,25 @@ const WHATSAPP_NUMBER = "201280287326";
 function Collection() {
   const { t, i18n } = useTranslation();
   const [activeCategory, setActiveCategory] = useState("all");
+  const [searchParams] = useSearchParams();
+  const highlightId = searchParams.get("highlight");
+  const [highlightedId, setHighlightedId] = useState(null);
+
+  useEffect(() => {
+    if (!highlightId) return;
+    setActiveCategory("all");
+    const scrollTimer = setTimeout(() => {
+      document
+        .getElementById(`product-${highlightId}`)
+        ?.scrollIntoView({ behavior: "smooth", block: "center" });
+      setHighlightedId(highlightId);
+    }, 150);
+    const clearTimer = setTimeout(() => setHighlightedId(null), 4000);
+    return () => {
+      clearTimeout(scrollTimer);
+      clearTimeout(clearTimer);
+    };
+  }, [highlightId]);
 
   const language = i18n.resolvedLanguage || i18n.language || "en";
   const isArabic = language.startsWith("ar");
@@ -58,7 +78,7 @@ function Collection() {
           />
         </div>
 
-        <ProductGrid items={filteredItems} />
+        <ProductGrid items={filteredItems} highlightedId={highlightedId} />
       </section>
 
       {/* WhatsApp invitation */}

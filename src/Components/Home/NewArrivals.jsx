@@ -1,6 +1,8 @@
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import products from "../../data/products";
+import { MessageCircle } from "lucide-react";
+import { whatsappDetailsLink } from "../../utils/whatsapp";
 
 function NewArrivals() {
   const { t, i18n } = useTranslation();
@@ -43,7 +45,7 @@ function NewArrivals() {
           {newItems.map((bouquet) => (
             <article key={bouquet.id} className="group">
               <Link
-                to="/collection"
+                to={`/collection?highlight=${bouquet.id}`}
                 className="relative block overflow-hidden bg-flower-champagne"
                 aria-label={t(bouquet.nameKey)}
               >
@@ -63,12 +65,30 @@ function NewArrivals() {
 
               <div className={`pt-4 ${isArabic ? "text-right" : "text-left"}`}>
                 <h3 className="font-display text-xl text-flower-burgundy">
-                  {t(bouquet.nameKey)}
+                  <Link
+                    to={`/collection?highlight=${bouquet.id}`}
+                    className="transition-colors hover:text-flower-rose"
+                  >
+                    {t(bouquet.nameKey)}
+                  </Link>
                 </h3>
 
                 <p className="mt-1.5 text-sm leading-6 text-flower-ink/70">
                   {t(bouquet.descriptionKey)}
                 </p>
+
+                <a
+                  href={whatsappDetailsLink(
+                    t(bouquet.nameKey, { lng: "ar" }),
+                    true
+                  )}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-3 inline-flex items-center gap-2 rounded-full border border-[#25D366]/50 px-4 py-2 text-sm font-medium text-flower-burgundy transition-colors duration-300 hover:border-[#25D366] hover:bg-[#25D366]/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366]"
+                >
+                  <MessageCircle size={15} className="text-[#1DA851]" />
+                  {t("collection.askWhatsApp")}
+                </a>
               </div>
             </article>
           ))}

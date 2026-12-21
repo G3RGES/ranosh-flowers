@@ -21,6 +21,7 @@ function Navbar() {
   const navLinks = [
     { label: t("nav.home"), to: "/" },
     { label: t("nav.collection"), to: "/collection" },
+    { label: t("nav.about"), to: "/our-story" },
   ];
 
   return (

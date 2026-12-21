@@ -2,11 +2,18 @@ import { useTranslation } from "react-i18next";
 import { MessageCircle } from "lucide-react";
 import { whatsappDetailsLink } from "../../utils/whatsapp";
 
-function ProductCard({ product }) {
+function ProductCard({ product, highlighted }) {
   const { t } = useTranslation();
 
   return (
-    <article className="group min-w-0">
+    <article
+      id={`product-${product.id}`}
+      className={`group min-w-0 scroll-mt-28 rounded-sm transition-shadow duration-700 ${
+        highlighted
+          ? "shadow-[0_0_0_3px_var(--color-flower-gold)]"
+          : "shadow-none"
+      }`}
+    >
       <div className="aspect-[4/5] overflow-hidden bg-[#E9DCD0]">
         <img
           src={product.image}
