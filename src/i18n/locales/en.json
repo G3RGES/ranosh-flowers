@@ -152,6 +152,26 @@
       "name": "Burgundy Butterfly Roses",
       "description": "A rich burgundy rose bouquet accented with butterflies and baby’s breath."
     },
+    "foreverPrincess": {
+      "name": "Forever Princess",
+      "description": "Pink and white roses in a soft organza wrap, finished with a satin ribbon."
+    },
+    "grandMixedRoses": {
+      "name": "Grand Mixed Roses",
+      "description": "A grand round bouquet of red, pink and cream roses in a rich burgundy wrap."
+    },
+    "crimsonButterfly": {
+      "name": "Crimson Butterfly",
+      "description": "Deep red roses in a white wrap, finished with a silver butterfly and ribbon."
+    },
+    "pinkLilyButterfly": {
+      "name": "Pink Lily Butterfly",
+      "description": "Pink and white roses with pink lilies, accented with golden butterflies."
+    },
+    "roseChrysanthemumMix": {
+      "name": "Rose Chrysanthemum Mix",
+      "description": "Pink and white roses mixed with purple-pink chrysanthemums in a sheer wrap."
+    },
     "whiteBeadedFan": {
       "name": "White Beaded Fan",
       "description": "A decorative white fan with delicate beaded details."

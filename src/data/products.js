@@ -260,6 +260,51 @@ const products = [
     "collection": "butterfly"
   },
   {
+    "id": "forever-princess",
+    "type": "bouquet",
+    "nameKey": "products.foreverPrincess.name",
+    "descriptionKey": "products.foreverPrincess.description",
+    "image": "/images/forever-princess-bouquet.jpg",
+    "featured": false,
+    "collection": "romantic"
+  },
+  {
+    "id": "grand-mixed-roses",
+    "type": "bouquet",
+    "nameKey": "products.grandMixedRoses.name",
+    "descriptionKey": "products.grandMixedRoses.description",
+    "image": "/images/grand-mixed-roses.jpg",
+    "featured": false,
+    "collection": "romantic"
+  },
+  {
+    "id": "crimson-butterfly",
+    "type": "bouquet",
+    "nameKey": "products.crimsonButterfly.name",
+    "descriptionKey": "products.crimsonButterfly.description",
+    "image": "/images/crimson-butterfly.jpg",
+    "featured": false,
+    "collection": "butterfly"
+  },
+  {
+    "id": "pink-lily-butterfly",
+    "type": "bouquet",
+    "nameKey": "products.pinkLilyButterfly.name",
+    "descriptionKey": "products.pinkLilyButterfly.description",
+    "image": "/images/pink-lily-butterfly.jpg",
+    "featured": false,
+    "collection": "butterfly"
+  },
+  {
+    "id": "rose-chrysanthemum-mix",
+    "type": "bouquet",
+    "nameKey": "products.roseChrysanthemumMix.name",
+    "descriptionKey": "products.roseChrysanthemumMix.description",
+    "image": "/images/rose-chrysanthemum-mix.jpg",
+    "featured": false,
+    "collection": "romantic"
+  },
+  {
     "id": "white-beaded-fan",
     "type": "accessory",
     "nameKey": "products.whiteBeadedFan.name",
