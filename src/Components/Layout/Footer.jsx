@@ -7,6 +7,7 @@ const WHATSAPP_NUMBER = "201280287326";
 
 const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/profile.php?id=61595270377179",
+  facebookGroup: "https://www.facebook.com/groups/1717781889646977",
 };
 
 function Footer() {
@@ -97,6 +98,18 @@ function Footer() {
                 </a>
               )}
             </div>
+
+            {SOCIAL_LINKS.facebookGroup && (
+              <a
+                href={SOCIAL_LINKS.facebookGroup}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-2 text-sm text-flower-champagne/80 underline decoration-flower-gold/50 underline-offset-4 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-flower-gold"
+              >
+                <FaFacebookF size={14} />
+                {t("footer.facebookGroup")}
+              </a>
+            )}
           </div>
         </div>
 

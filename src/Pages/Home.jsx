@@ -1,4 +1,5 @@
 import FeaturedCollection from "../Components/Home/FeaturedCollection";
+import NewArrivals from "../Components/Home/NewArrivals";
 import Hero from "./../Components/Home/Hero";
 
 function Home() {
@@ -7,6 +8,7 @@ function Home() {
       <main>
         <Hero />
         <FeaturedCollection />
+        <NewArrivals />
       </main>
     </>
   );

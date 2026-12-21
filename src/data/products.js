@@ -261,6 +261,7 @@ const products = [
   },
   {
     "id": "forever-princess",
+    "isNew": true,
     "type": "bouquet",
     "nameKey": "products.foreverPrincess.name",
     "descriptionKey": "products.foreverPrincess.description",
@@ -270,6 +271,7 @@ const products = [
   },
   {
     "id": "grand-mixed-roses",
+    "isNew": true,
     "type": "bouquet",
     "nameKey": "products.grandMixedRoses.name",
     "descriptionKey": "products.grandMixedRoses.description",
@@ -279,6 +281,7 @@ const products = [
   },
   {
     "id": "crimson-butterfly",
+    "isNew": true,
     "type": "bouquet",
     "nameKey": "products.crimsonButterfly.name",
     "descriptionKey": "products.crimsonButterfly.description",
@@ -288,6 +291,7 @@ const products = [
   },
   {
     "id": "pink-lily-butterfly",
+    "isNew": true,
     "type": "bouquet",
     "nameKey": "products.pinkLilyButterfly.name",
     "descriptionKey": "products.pinkLilyButterfly.description",
@@ -297,6 +301,7 @@ const products = [
   },
   {
     "id": "rose-chrysanthemum-mix",
+    "isNew": true,
     "type": "bouquet",
     "nameKey": "products.roseChrysanthemumMix.name",
     "descriptionKey": "products.roseChrysanthemumMix.description",
