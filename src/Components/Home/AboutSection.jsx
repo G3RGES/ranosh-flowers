@@ -75,6 +75,18 @@ function AboutSection() {
             {t("about.description")}
           </p>
 
+          <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
+            {t("about.story1")}
+          </p>
+
+          <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
+            {t("about.story2")}
+          </p>
+
+          <p className="mt-5 max-w-xl text-sm leading-8 text-flower-ink/75 sm:text-base sm:leading-9">
+            {t("about.story3")}
+          </p>
+
           <div className="mt-7 flex items-center gap-4">
             <span className="text-2xl text-flower-gold" aria-hidden="true">
               ✳
@@ -87,6 +99,41 @@ function AboutSection() {
           <div className="mt-9 h-px w-24 bg-flower-gold/70" />
         </motion.div>
       </div>
+
+      {/* Customer moments */}
+      <motion.div
+        {...reveal}
+        className="mx-auto mt-20 max-w-7xl px-5 sm:mt-24 sm:px-8"
+      >
+        <div
+          className={`mb-10 flex items-center gap-3 ${
+            isArabic ? "flex-row-reverse text-right" : ""
+          }`}
+        >
+          <span className="h-px w-10 bg-flower-rose" />
+          <h3 className="font-display text-3xl text-flower-burgundy sm:text-4xl">
+            {t("about.galleryTitle")}
+          </h3>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8">
+          {["customer-1", "customer-2", "customer-3"].map((photo) => (
+            <figure
+              key={photo}
+              className="overflow-hidden border border-flower-gold/40 bg-white p-2"
+            >
+              <div className="aspect-[3/4] overflow-hidden">
+                <img
+                  src={`/images/${photo}.jpg`}
+                  alt={t("about.galleryAlt")}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+            </figure>
+          ))}
+        </div>
+      </motion.div>
     </section>
   );
 }
