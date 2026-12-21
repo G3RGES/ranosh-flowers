@@ -33,6 +33,13 @@
     "empty": "Nothing to display here just yet.",
     "askWhatsApp": "Ask on WhatsApp"
   },
+  "newArrivals": {
+    "eyebrow": "JUST ARRIVED",
+    "title": "Newly Added",
+    "description": "The newest bouquets to join our collection, fresh from the worktable.",
+    "viewAll": "View All Bouquets",
+    "badge": "New"
+  },
   "contact": {
     "eyebrow": "MADE WITH LOVE",
     "title": "Have Something Special in Mind?",
