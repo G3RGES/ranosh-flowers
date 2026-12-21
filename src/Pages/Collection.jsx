@@ -10,7 +10,7 @@ const allItems = [...products, ...packages];
 
 // Replace this with the owner's WhatsApp number.
 // Use international format without +, spaces, or dashes.
-const WHATSAPP_NUMBER = "+201280287326";
+const WHATSAPP_NUMBER = "201280287326";
 
 function Collection() {
   const { t, i18n } = useTranslation();
@@ -24,7 +24,10 @@ function Collection() {
       return allItems;
     }
 
-    return allItems.filter((item) => item.type === activeCategory);
+    return allItems.filter(
+      (item) =>
+        item.type === activeCategory || item.collection === activeCategory
+    );
   }, [activeCategory]);
 
   return (

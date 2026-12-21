@@ -26,9 +26,12 @@
     "filters": {
       "all": "All",
       "bouquets": "Bouquets",
-      "packages": "Weddings & Events"
+      "packages": "Weddings & Events",
+      "butterfly": "Butterfly Bouquets",
+      "pipeCleaner": "Handmade Pipe-Cleaner"
     },
-    "empty": "Nothing to display here just yet."
+    "empty": "Nothing to display here just yet.",
+    "askWhatsApp": "Ask on WhatsApp"
   },
   "contact": {
     "eyebrow": "MADE WITH LOVE",

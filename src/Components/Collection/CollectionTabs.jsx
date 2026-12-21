@@ -4,6 +4,8 @@ const categories = [
   { id: "all", labelKey: "collection.filters.all" },
   { id: "bouquet", labelKey: "collection.filters.bouquets" },
   { id: "package", labelKey: "collection.filters.packages" },
+  { id: "butterfly", labelKey: "collection.filters.butterfly" },
+  { id: "pipe-cleaner", labelKey: "collection.filters.pipeCleaner" },
 ];
 
 function CollectionTabs({ activeCategory, onCategoryChange }) {

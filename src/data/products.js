@@ -117,7 +117,7 @@ const products = [
     "descriptionKey": "products.goldenButterflyBouquet.description",
     "image": "/images/bouquet-white-gold-butterflies.jpg",
     "featured": false,
-    "collection": "celebration"
+    "collection": "butterfly"
   },
   {
     "id": "blush-rose-elegance",
@@ -135,7 +135,7 @@ const products = [
     "descriptionKey": "products.lilacGarden.description",
     "image": "/images/bouquet-tulips-purple-daisy.jpg",
     "featured": false,
-    "collection": "seasonal"
+    "collection": "pipe-cleaner"
   },
   {
     "id": "bluebell-tulips",
@@ -144,7 +144,7 @@ const products = [
     "descriptionKey": "products.bluebellTulips.description",
     "image": "/images/bouquet-blue-white-tulips.jpg",
     "featured": false,
-    "collection": "seasonal"
+    "collection": "pipe-cleaner"
   },
   {
     "id": "crimson-lily",
@@ -162,7 +162,7 @@ const products = [
     "descriptionKey": "products.blueButterflyDream.description",
     "image": "/images/bouquet-blue-butterflies.jpg",
     "featured": false,
-    "collection": "celebration"
+    "collection": "butterfly"
   },
   {
     "id": "ruby-mix",
@@ -238,7 +238,7 @@ const products = [
     "descriptionKey": "products.pinkTulipDelight.description",
     "image": "/images/bouquet-pink-tulips.jpg",
     "featured": false,
-    "collection": "romantic"
+    "collection": "pipe-cleaner"
   },
   {
     "id": "ivory-rose-hand-tied",
@@ -257,7 +257,7 @@ const products = [
     "descriptionKey": "products.burgundyButterflyRoses.description",
     "image": "/images/bouquet-burgundy-roses-butterflies.jpg",
     "featured": true,
-    "collection": "romantic"
+    "collection": "butterfly"
   },
   {
     "id": "white-beaded-fan",
