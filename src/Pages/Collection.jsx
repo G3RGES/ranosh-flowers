@@ -22,7 +22,6 @@ function Collection() {
 
   useEffect(() => {
     if (!highlightId) return;
-    setActiveCategory("all");
     const scrollTimer = setTimeout(() => {
       document
         .getElementById(`product-${highlightId}`)
