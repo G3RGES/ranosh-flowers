@@ -51,7 +51,7 @@ function NewArrivals() {
               >
                 <div className="aspect-[4/5] overflow-hidden">
                   <img
-                    src={bouquet.image}
+                    src={bouquet.id}
                     alt={t(bouquet.nameKey)}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -81,7 +81,7 @@ function NewArrivals() {
                   href={whatsappDetailsLink(
                     t(bouquet.nameKey, { lng: "ar" }),
                     true,
-                    bouquet.image
+                    bouquet.id
                   )}
                   target="_blank"
                   rel="noreferrer"
