@@ -16,7 +16,7 @@ function PackageCard({ packageItem, highlighted }) {
     >
       <div className="aspect-[4/5] overflow-hidden bg-[#E9DCD0]">
         <img
-          src={packageItem.id}
+          src={packageItem.image}
           alt={t(packageItem.nameKey)}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"

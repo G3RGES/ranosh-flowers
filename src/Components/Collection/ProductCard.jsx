@@ -16,7 +16,7 @@ function ProductCard({ product, highlighted }) {
     >
       <div className="aspect-[4/5] overflow-hidden bg-[#E9DCD0]">
         <img
-          src={product.id}
+          src={product.image}
           alt={t(product.nameKey)}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"

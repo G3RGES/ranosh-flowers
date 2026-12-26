@@ -51,7 +51,7 @@ function NewArrivals() {
               >
                 <div className="aspect-[4/5] overflow-hidden">
                   <img
-                    src={bouquet.id}
+                    src={bouquet.image}
                     alt={t(bouquet.nameKey)}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
