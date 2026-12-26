@@ -135,14 +135,18 @@ function AboutSection({ variant = "full" }) {
         </div>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8">
-          {["customer-1", "customer-2", "customer-3"].map((photo) => (
+          {[
+            "834868349_2623676884744201_7650952209885871360_n.jpg",
+            "935832013_122202447878839608_811008338040409676_n.jpg",
+            "935832094_122200815626839608_6865805436342055125_n.jpg",
+          ].map((photo) => (
             <figure
               key={photo}
               className="overflow-hidden border border-flower-gold/40 bg-white p-2"
             >
               <div className="aspect-[3/4] overflow-hidden">
                 <img
-                  src={`/images/${photo}.jpg`}
+                  src={`/images/${photo}`}
                   alt={t("about.galleryAlt")}
                   loading="lazy"
                   className="h-full w-full object-cover"
